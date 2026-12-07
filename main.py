@@ -13,7 +13,7 @@ APP_DIR = Path(__file__).parent
 MAX_PDF_MB = 18
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
-app = FastAPI(title="GURVEX AI")
+app = FastAPi()
 
 app.mount("/static", StaticFiles(directory=APP_DIR / "static"), name="static")
 
